@@ -1,7 +1,8 @@
 def greet_user(username):
     """Display a simple greeting."""
-    print(f"Hello, {username.title()}!")
+    return username.title()
     
-greet_user('karl')
+title_name  = greet_user('karl')
+print(title_name)
 greet_user('mary')
 greet_user('rosa')
